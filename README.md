@@ -370,7 +370,7 @@ Potential future enhancements include:
 - Demand forecasting.
 - Advanced business performance monitoring.
 
-GitHub Repository: https://github.com/bushrakhan06-lab/amazon-business-analytics-2026
+GitHub Repository: https://github.com/bushrakhan06-lab/amazon-business-analytics.2026
 
 ---
 
