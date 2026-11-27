@@ -1,2 +1,388 @@
-# amazon-business-analytics.2026
-An End-to-End Amazon India E-commerce business analytics project using Power BI, Power Query, DAX and Excel. Features a six-page interactive dashboard, star schema data model, 50 DAX measures and business insights.
+# amazon-business-analytics-2026
+🛒 Amazon India – Comprehensive E-Commerce Business Analytics Dashboard (2026)
+
+Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth:
+An End-to-End Business Intelligence & Data Analytics Project using Microsoft Power BI.
+
+
+📌 1. Project Overview :
+
+This project presents an end-to-end Business Intelligence solution for comprehensive analysis of Amazon India's e-commerce and online retail business performance.
+
+Developed using Microsoft Power BI, the solution transforms raw business data into meaningful insights through an interactive, multi-dimensional dashboard.
+
+The project covers Six major analytical dimensions:
+1. Executive Business Overview
+2. Sales & Revenue Analysis
+3. Profit & Financial Analysis
+4. Inventory & Product Analysis
+5. Customer Analytics
+6. Business Insights & Recommendations
+
+The primary goal is to identify business problems, monitor performance, discover growth opportunities and support smarter, data-driven decision-making.
+
+🎯 2. Project Objectives
+
+The project aims to answer important business questions:
+
+- How is the overall business performing?
+- Which products and categories generate the highest revenue?
+- Which brands and products contribute most to profitability?
+- Are business sales targets being achieved?
+- Which geographical regions and sales channels drive growth?
+- What is the customer retention and repeat purchase performance?
+- Which products face inventory and stock-related risks?
+- How efficiently are orders being delivered?
+- What strategic actions can management take to improve business performance?
+
+📊 3. Project at a Glance
+
+Project Title| Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Case Study| Amazon India E-Commerce Business
+Domain| Business Intelligence & Data Analytics
+Dataset Source| Kaggle
+Dataset Type| Secondary / Publicly Available Sample Dataset
+Dataset Records| 1,000 Rows
+Dataset Columns| 44 Columns
+Dashboard Pages| 6
+Data Model| Star Schema
+Total Model Tables| 6
+Dimension Tables| 5
+DAX Measures| 50
+Primary Tool| Microsoft Power BI
+
+🗂️ 4. Dataset Information
+
+Dataset Name: Amazon Sales Data 2026 
+
+Source: Kaggle 
+Dataset: https://drive.google.com/file/d/1eUMePUU33P_Bncw02QTGhlWs7VcHEhXC/view?usp=drivesdk
+
+Format: Excel
+
+Dataset Size: 1,000 records × 44 columns
+
+Stated Date Coverage: 1 January 2026 – 31 December 2026
+
+Dataset Categories: The dataset contains business information across.
+
+- Order Information
+- Customer Information
+- Geographic Information
+- Product & Category Information
+- Sales Channel & Device Information
+- Revenue & Discount Information
+- Cost & Profitability Information
+- Delivery & Return Information
+- Customer Rating Information
+- Inventory & Stock Information
+
+The 44 original dataset columns include Order ID, Order Date,	Month	,Quarter,	Year, Customer ID,	Customer Name,	Customer Segment, Country	,State,	City,	Region,	Sales Channel, Device Type,	Category	,Sub-Category	,Product Name,	Brand,	SKU,	Fulfillment Type,	Payment Method	,Order Status,	Quantity,	Unit Price,	Discount %,	Discount Amount, 	Gross Sales,	Net Sales,	Shipping Cost,	COGS	, Profit,	Profit Margin %	, Delivery Days, 	Delivery Status,	Return Status,	Return Reason,	Customer Rating,	Review Count,	Prime Member,	Promotion Type,	Sales Target,	Target Achievement %,	Inventory Level,	Stock Status.
+
+🛠️ 5. Tools & Technologies Used :
+
+Kaggle| Dataset sourcing
+Microsoft Excel| Data exploration
+Power BI Desktop| Dashboard development
+Power Query Editor| Data cleaning and transformation
+ETL| Extract, Transform & Load
+DAX| Business calculations and KPIs
+Data Modelling| Star Schema architecture
+GitHub| Project documentation and version hosting
+
+🔄 6. Project Workflow & Methodology:
+
+Phase 1 – Data Collection & Understanding.
+
+- Identified and downloaded the relevant e-commerce dataset from Kaggle.
+- Explored the original Excel workbook.
+- Studied the 44 dataset columns and their business meanings.
+- Identified the available data attributes and analytical requirements.
+- Defined the major business questions.
+
+Phase 2 – Data Cleaning & ETL :
+
+Used Power Query Editor to prepare the dataset:
+
+- Imported the Excel table into Power BI.
+- Renamed and organized the query.
+- Created necessary column.
+- Reviewed and corrected data types.
+- Handled missing values.
+- Retained missing Customer Rating values as blank.
+- Applied Trim and Clean to text columns.
+- Used Column Quality, Column Distribution and Column Profile to inspect data quality.
+- Loaded the transformed data into the Power BI model.
+
+Phase 3 – Data Modelling: Professional Star Schema Data Model
+
+Designed a six-table star schema.
+
+Fact Table:
+- Amazon Data
+
+Dimension Tables:
+1. DimDate – Calendar and time analysis.
+2. DimCustomer – Customer identification.
+3. DimProduct – Product and category analysis.
+4. DimGeography – Regional and geographical analysis.
+5. DimChannel – Sales channel and device analysis.
+
+Established five active one-to-many relationships between the fact and dimension tables, using single-direction filtering.
+
+Phase 4 – DAX Measures Development:
+
+Created a dedicated DAX Measure Table containing 50 business and analytical measures.
+
+The measures are organized into eight display folders:
+
+01| Business KPIs| 7
+02| Sales & Revenue| 9
+03| Profitability| 6
+04| Operations| 5
+05| Customer Analytics| 7
+06| Inventory| 7
+07| Time Intelligence| 6
+08| Business Insights| 3
+ Total| 50
+
+The calculations include:
+
+- Sales and revenue KPIs.
+- Profit and profitability metrics.
+- Sales target achievement.
+- Order status, cancellation and delivery rates.
+- Return and customer retention analysis.
+- Inventory risk monitoring.
+- Month-on-month performance.
+- Year-to-date calculations.
+- Dynamic business commentary and performance insights.
+
+Phase 5 – Interactive Dashboard Development :
+
+Designed six interconnected dashboard pages using a consistent visual design system, interactive slicers, KPI cards, charts, tables and business insights.
+
+📈 7. Dashboard Pages & Analytical Modules :
+
+01. Executive Overview
+
+Purpose: Provide management with a complete overview of business health.
+
+Key KPIs:
+
+- Total Sales
+- Total Profit
+- Target Achievement
+- Total Orders
+- Unique Customers
+- Average Order Value
+- Delivery Rate
+- Cancellation Rate
+
+Visualizations:
+
+- Monthly Sales Performance.
+- Profit Contribution by Category.
+- Top 10 Products by Revenue.
+- Order Fulfilment & Delivery Performance.
+- Executive Insights.
+
+02. Sales & Revenue Analysis
+
+Purpose: Understand revenue generation, sales growth and target performance.
+
+Key KPIs:
+
+- Total Sales
+- Gross Sales
+- Total Orders
+- Average Order Value
+- Total Discount
+- Sales Target
+- Target Achievement
+- Month-on-Month Sales Growth
+
+Visualizations:
+
+- Monthly Sales Trend.
+- Sales Performance across India.
+- Revenue vs Discount Contribution by Category.
+- Sales Channel Performance.
+- Sales Target Achievement Table.
+- Sales Performance Insights.
+
+03. Profit & Financial Analysis
+
+Purpose: Evaluate financial health, profitability and cost structure.
+
+Key KPIs:
+
+- Total Profit
+- Profit Margin
+- Net Sales
+- Profit per Delivered Order
+- Delivered COGS
+- Delivered Shipping Cost
+- Loss-Making Orders
+- Month-on-Month Profit Growth
+
+Visualizations:
+
+- Monthly Profit Trend.
+- Profit Contribution by Brand.
+- Top 10 Products by Profit.
+- Financial Analysis Table.
+- Financial Performance Insights.
+
+04. Inventory & Products Analysis
+
+Purpose: Monitor stock availability, product demand and inventory risks.
+
+Key KPIs:
+
+- Total Products
+- In Stock SKUs
+- Low Stock SKUs
+- Out of Stock SKUs
+- Recorded Inventory Units
+- Low Stock Percentage
+- Out of Stock Percentage
+- Total Quantity Sold
+
+Visualizations:
+
+- Inventory Stock Status.
+- Inventory Units by Category.
+- Product Demand Analysis.
+- Revenue vs Profit Contribution by Product.
+- Product Performance Matrix.
+
+05. Customer Analysis
+
+Purpose: Understand purchasing behaviour, customer retention and customer satisfaction.
+
+Key KPIs:
+
+- Unique Customers
+- Delivered Customers
+- Repeat Customers
+- Repeat Customer Rate
+- Average Customer Rating
+- Prime Orders
+- Prime Order Share
+- Return Rate
+
+Visualizations:
+
+- Customer Segment Distribution.
+- Revenue Contribution by Customer Segment.
+- Prime vs Non-Prime Performance.
+- Customer Satisfaction & Rating Analysis.
+- Repeat Customer Analysis.
+
+06. Business Insights & Recommendations
+
+Purpose: Convert analytical findings into management insights and strategic actions.
+
+Visualizations:
+
+- Business Performance Overview.
+- Business Risk & Performance Monitoring.
+- Risk Trend Analysis.
+- Product Growth Opportunity Matrix.
+- Management Scorecard.
+- Order Fulfilment Status.
+
+🧠 8. Business Intelligence & Analytical Capabilities
+
+The dashboard enables management to explore:
+
+- Overall business performance.
+- Revenue and sales target achievement.
+- Profitability and financial health.
+- Regional and channel performance.
+- Customer behaviour and retention.
+- Inventory and product performance.
+- Operational efficiency.
+- Business risks and growth opportunities.
+
+📷 9. Dashboard Preview :
+
+Executive Overview
+
+
+
+Sales & Revenue Analysis
+
+
+
+Profit & Financial Analysis
+
+
+Inventory & Products Analysis
+
+
+Customer Analysis
+
+
+Business Insights & Recommendations
+
+
+
+Star Schema Data Model
+
+
+🎓 10. Skills Demonstrated
+
+Technical Skills:
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Microsoft Excel
+- ETL
+- Data Cleaning
+- Data Transformation
+- Data Modelling
+- Star Schema Architecture
+- Data Visualization
+- KPI Development
+
+Business & Analytical Skills:
+
+- Business Intelligence
+- Business Requirements Analysis
+- Sales & Revenue Analysis
+- Profitability Analysis
+- Customer Analytics
+- Inventory Analysis
+- Performance Monitoring
+- Business Insights
+- Strategic Recommendations
+- Data-Driven Decision-Making
+
+🚀 11. Future Scope:
+
+Potential future enhancements include:
+
+- Integration of larger business datasets.
+- Automated data refresh.
+- Advanced customer segmentation.
+- Sales forecasting.
+- Predictive inventory analytics.
+- Demand forecasting.
+- Advanced business performance monitoring.
+
+GitHub Repository: https://github.com/bushrakhan06-lab/amazon-business-analytics-2026
+
+---
+
+⚠️ Disclaimer
+
+This is an independent academic and portfolio project developed for educational and analytical purposes using a publicly available Kaggle dataset.
+
+It is not an official Amazon project and is not affiliated with, endorsed by or commissioned by Amazon.
+
+The dataset is not verified internal Amazon business data. All findings are limited to the supplied sample dataset and should not be interpreted as actual Amazon corporate performance.
+
+Amazon is a trademark of Amazon.com, Inc. All rights belong to their respective owners.
