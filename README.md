@@ -372,6 +372,14 @@ Potential future enhancements include:
 
 GitHub Repository: https://github.com/bushrakhan06-lab/amazon-business-analytics.2026
 
+Author:
+
+Bushra Khan
+
+Bachelor of Computer Applications Student
+
+This project is part of my learning journey in Data Analytics.
+
 ---
 
 ⚠️ Disclaimer
