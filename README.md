@@ -311,9 +311,7 @@ The dashboard enables management to explore:
 Executive Overview
 
 
-
 Sales & Revenue Analysis
-
 
 
 Profit & Financial Analysis
@@ -326,7 +324,6 @@ Customer Analysis
 
 
 Business Insights & Recommendations
-
 
 
 Star Schema Data Model
