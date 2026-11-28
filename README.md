@@ -295,25 +295,25 @@ Project Deliverables:
 📷 9. Dashboard Preview :
 
 Executive Overview
-
+01. Executive_Overview.jpeg
 
 Sales & Revenue Analysis
-
+02. Sales_&_Revenue_Analysis.jpeg
 
 Profit & Financial Analysis
-
+03. Profit_&_Financial_Analysis.jpeg
 
 Inventory & Products Analysis
-
+04. Inventory_&_Product_Analysis.jpeg
 
 Customer Analysis
-
+05. Customer_Analysis.jpeg
 
 Business Insights & Recommendations
-
+06. Business_Insights_&_Recommendations.jpeg
 
 Star Schema Data Model
-
+07. Star_Schema_Data_Model.jpeg
 
 🎓 10. Skills Demonstrated.
 
