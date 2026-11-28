@@ -35,6 +35,9 @@ The project aims to answer important business questions:
 - How efficiently are orders being delivered?
 - What strategic actions can management take to improve business performance?
 
+It is Designed to support data-driven decision-making and solve business challenges across diverse industries including small and large businesses, retail and e-commerce, restaurants and cafés, manufacturing, wholesale, marketing, budgeting and finance, and many more.
+
+
 📊 3. Project at a Glance :
 
 Project Title| Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
