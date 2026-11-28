@@ -1,28 +1,28 @@
-# amazon-business-analytics-2026
+# amazon-business-analytics.2026
 🛒 Amazon India – Comprehensive E-Commerce Business Analytics Dashboard (2026)
 
-Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth:
+Topic : Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth.
 An End-to-End Business Intelligence & Data Analytics Project using Microsoft Power BI.
 
 
 📌 1. Project Overview :
 
-This project presents an end-to-end Business Intelligence solution for comprehensive analysis of Amazon India's e-commerce and online retail business performance.
+This project presents an end-to-end Business Intelligence solution for comprehensive performance analysis of Amazon India's e-commerce and online retail business.
 
 Developed using Microsoft Power BI, the solution transforms raw business data into meaningful insights through an interactive, multi-dimensional dashboard.
 
 The project covers Six major analytical dimensions:
-1. Executive Business Overview
-2. Sales & Revenue Analysis
-3. Profit & Financial Analysis
-4. Inventory & Product Analysis
-5. Customer Analytics
-6. Business Insights & Recommendations
+1. Executive Business Overview.
+2. Sales & Revenue Analysis.
+3. Profit & Financial Analysis.
+4. Inventory & Product Analysis.
+5. Customer Analytics.
+6. Business Insights & Recommendations.
 
 The primary goal is to identify business problems, monitor performance, discover growth opportunities and support smarter, data-driven decision-making.
 
 🎯 2. Project Objectives
-
+Businesses generate large amounts of data but often struggle to convert it into actionable information.
 The project aims to answer important business questions:
 
 - How is the overall business performing?
@@ -35,7 +35,7 @@ The project aims to answer important business questions:
 - How efficiently are orders being delivered?
 - What strategic actions can management take to improve business performance?
 
-📊 3. Project at a Glance
+📊 3. Project at a Glance :
 
 Project Title| Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
 Case Study| Amazon India E-Commerce Business
@@ -51,7 +51,7 @@ Dimension Tables| 5
 DAX Measures| 50
 Primary Tool| Microsoft Power BI
 
-🗂️ 4. Dataset Information
+🗂️ 4. Dataset Information :
 
 Dataset Name: Amazon Sales Data 2026 
 
@@ -81,14 +81,14 @@ The 44 original dataset columns include Order ID, Order Date,	Month	,Quarter,	Ye
 
 🛠️ 5. Tools & Technologies Used :
 
-Kaggle| Dataset sourcing
-Microsoft Excel| Data exploration
-Power BI Desktop| Dashboard development
-Power Query Editor| Data cleaning and transformation
-ETL| Extract, Transform & Load
-DAX| Business calculations and KPIs
-Data Modelling| Star Schema architecture
-GitHub| Project documentation and version hosting
+•Kaggle: Dataset sourcing.
+•Microsoft Excel: Initial data exploration and understanding.
+•Microsoft Power BI Desktop: Interactive dashboard development.
+•Power Query Editor: Data transformation and cleaning.
+•ETL: Extract, Transform and Load.
+•DAX (Data Analysis Expressions): Business calculations and analytical measures.
+•Power BI Data Modelling: Star schema architecture.
+•GitHub: Project documentation and portfolio hosting.
 
 🔄 6. Project Workflow & Methodology:
 
@@ -101,25 +101,23 @@ Phase 1 – Data Collection & Understanding.
 - Defined the major business questions.
 
 Phase 2 – Data Cleaning & ETL :
-
 Used Power Query Editor to prepare the dataset:
 
 - Imported the Excel table into Power BI.
-- Renamed and organized the query.
-- Created necessary column.
+- Renamed and organized the queries.
+- Created necessary column. Standardized the columns.
 - Reviewed and corrected data types.
-- Handled missing values.
-- Retained missing Customer Rating values as blank.
-- Applied Trim and Clean to text columns.
-- Used Column Quality, Column Distribution and Column Profile to inspect data quality.
+- Handled missing values in return reason column.
+- Retained missing Customer Rating values.
+- Applied Trim and Clean transformations to text columns.
+- Used Column Quality, Column Distribution and Column Profile to inspect data quality, errors and column distribution values.
 - Loaded the transformed data into the Power BI model.
 
-Phase 3 – Data Modelling: Professional Star Schema Data Model
-
+Phase 3 – Data Modelling: Building Professional Star Schema Data Model.
 Designed a six-table star schema.
 
 Fact Table:
-- Amazon Data
+- Amazon Data.
 
 Dimension Tables:
 1. DimDate – Calendar and time analysis.
@@ -131,11 +129,9 @@ Dimension Tables:
 Established five active one-to-many relationships between the fact and dimension tables, using single-direction filtering.
 
 Phase 4 – DAX Measures Development:
-
 Created a dedicated DAX Measure Table containing 50 business and analytical measures.
 
 The measures are organized into eight display folders:
-
 01| Business KPIs| 7
 02| Sales & Revenue| 9
 03| Profitability| 6
@@ -156,20 +152,17 @@ The calculations include:
 - Inventory risk monitoring.
 - Month-on-month performance.
 - Year-to-date calculations.
-- Dynamic business commentary and performance insights.
+- Dynamic text-based DAX measures to communicate business performance insights.
 
 Phase 5 – Interactive Dashboard Development :
-
-Designed six interconnected dashboard pages using a consistent visual design system, interactive slicers, KPI cards, charts, tables and business insights.
+Developed six interconnected Power BI dashboard pages using a consistent design system, interactive slicers, KPI cards, charts, tables and analytical visuals
 
 📈 7. Dashboard Pages & Analytical Modules :
 
-01. Executive Overview
-
+01. Executive Overview.
 Purpose: Provide management with a complete overview of business health.
 
 Key KPIs:
-
 - Total Sales
 - Total Profit
 - Target Achievement
@@ -180,19 +173,16 @@ Key KPIs:
 - Cancellation Rate
 
 Visualizations:
-
 - Monthly Sales Performance.
 - Profit Contribution by Category.
 - Top 10 Products by Revenue.
 - Order Fulfilment & Delivery Performance.
 - Executive Insights.
 
-02. Sales & Revenue Analysis
-
+02. Sales & Revenue Analysis.
 Purpose: Understand revenue generation, sales growth and target performance.
 
 Key KPIs:
-
 - Total Sales
 - Gross Sales
 - Total Orders
@@ -203,7 +193,6 @@ Key KPIs:
 - Month-on-Month Sales Growth
 
 Visualizations:
-
 - Monthly Sales Trend.
 - Sales Performance across India.
 - Revenue vs Discount Contribution by Category.
@@ -211,12 +200,10 @@ Visualizations:
 - Sales Target Achievement Table.
 - Sales Performance Insights.
 
-03. Profit & Financial Analysis
-
+03. Profit & Financial Analysis.
 Purpose: Evaluate financial health, profitability and cost structure.
 
 Key KPIs:
-
 - Total Profit
 - Profit Margin
 - Net Sales
@@ -227,19 +214,16 @@ Key KPIs:
 - Month-on-Month Profit Growth
 
 Visualizations:
-
 - Monthly Profit Trend.
 - Profit Contribution by Brand.
 - Top 10 Products by Profit.
 - Financial Analysis Table.
 - Financial Performance Insights.
 
-04. Inventory & Products Analysis
-
+04. Inventory & Products Analysis.
 Purpose: Monitor stock availability, product demand and inventory risks.
 
 Key KPIs:
-
 - Total Products
 - In Stock SKUs
 - Low Stock SKUs
@@ -250,19 +234,16 @@ Key KPIs:
 - Total Quantity Sold
 
 Visualizations:
-
 - Inventory Stock Status.
 - Inventory Units by Category.
 - Product Demand Analysis.
 - Revenue vs Profit Contribution by Product.
 - Product Performance Matrix.
 
-05. Customer Analysis
-
+05. Customer Analysis.
 Purpose: Understand purchasing behaviour, customer retention and customer satisfaction.
 
 Key KPIs:
-
 - Unique Customers
 - Delivered Customers
 - Repeat Customers
@@ -273,19 +254,16 @@ Key KPIs:
 - Return Rate
 
 Visualizations:
-
 - Customer Segment Distribution.
 - Revenue Contribution by Customer Segment.
 - Prime vs Non-Prime Performance.
 - Customer Satisfaction & Rating Analysis.
 - Repeat Customer Analysis.
 
-06. Business Insights & Recommendations
-
+06. Business Insights & Recommendations.
 Purpose: Convert analytical findings into management insights and strategic actions.
 
 Visualizations:
-
 - Business Performance Overview.
 - Business Risk & Performance Monitoring.
 - Risk Trend Analysis.
@@ -293,18 +271,26 @@ Visualizations:
 - Management Scorecard.
 - Order Fulfilment Status.
 
-🧠 8. Business Intelligence & Analytical Capabilities
+🧠 8. Business Intelligence & Analytical Capabilities.
 
 The dashboard enables management to explore:
+•Multi-dimensional business performance analysis.
+•Interactive filtering and cross-page exploration.
+•Time intelligence and monthly performance comparisons.
+•Sales target and profitability monitoring.
+•Product and inventory risk identification.
+•Customer retention and purchasing behaviour analysis.
+•Dynamic business commentary.
+•Management-oriented insights and recommendations.
 
-- Overall business performance.
-- Revenue and sales target achievement.
-- Profitability and financial health.
-- Regional and channel performance.
-- Customer behaviour and retention.
-- Inventory and product performance.
-- Operational efficiency.
-- Business risks and growth opportunities.
+Project Deliverables: 
+•Interactive six-page Power BI dashboard.
+•Six-table star schema data model.
+•Dedicated DAX Measure Table with 50 measures.
+•Power Query ETL workflow.
+•Business performance and operational KPIs.
+•Business insights and strategic recommendations.
+•Project documentation and dashboard screenshots.
 
 📷 9. Dashboard Preview :
 
@@ -329,10 +315,9 @@ Business Insights & Recommendations
 Star Schema Data Model
 
 
-🎓 10. Skills Demonstrated
+🎓 10. Skills Demonstrated.
 
 Technical Skills:
-
 - Microsoft Power BI
 - Power Query
 - DAX
@@ -361,9 +346,8 @@ Business & Analytical Skills:
 🚀 11. Future Scope:
 
 Potential future enhancements include:
-
-- Integration of larger business datasets.
-- Automated data refresh.
+- Integration of larger and more comprehensive business datasets.
+- Automated data refresh and reporting.
 - Advanced customer segmentation.
 - Sales forecasting.
 - Predictive inventory analytics.
