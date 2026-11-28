@@ -294,31 +294,31 @@ Project Deliverables:
 
 📷 9. Dashboard Preview.
 
-Executive Overview :
+01. Executive Overview :
 
 <img width="1336" height="756" alt="01  Executive_Overview" src="https://github.com/user-attachments/assets/394733c7-a969-4fce-970b-15672c292bbe" />
 
-Sales & Revenue Analysis :
+02. Sales & Revenue Analysis :
 
 <img width="1321" height="741" alt="02  Sales_ _Revenue_Analysis" src="https://github.com/user-attachments/assets/2b24d288-deb2-49b3-b424-25690dcf6778" />
 
-Profit & Financial Analysis :
+03. Profit & Financial Analysis :
 
 <img width="1339" height="751" alt="03  Profit_ _Financial_Analysis" src="https://github.com/user-attachments/assets/d1cdb970-432b-4284-8d06-5acc7ce83caf" />
 
-Inventory & Products Analysis :
+04. Inventory & Products Analysis :
 
 <img width="1336" height="753" alt="04  Inventory_ _Product_Analysis" src="https://github.com/user-attachments/assets/81ce216f-8ce3-4801-9098-175dba4cf59e" />
 
-Customer Analysis :
+05. Customer Analysis :
 
 <img width="1333" height="750" alt="05  Customer_Analysis" src="https://github.com/user-attachments/assets/25aecfcb-37cf-44af-a67b-9645c3ce10d2" />
 
-Business Insights & Recommendations :
+06. Business Insights & Recommendations :
 
 <img width="1342" height="754" alt="06  Business_Insights_ _Recommendations" src="https://github.com/user-attachments/assets/7ac45b20-0c38-4fc7-8074-ca20ec2f29f1" />
 
-Star Schema Data Model :
+07. Star Schema Data Model :
 
 <img width="1600" height="679" alt="07  Star_Schema_Data_Model" src="https://github.com/user-attachments/assets/03467177-88ec-47f6-8394-e2a807ac7498" />
 
