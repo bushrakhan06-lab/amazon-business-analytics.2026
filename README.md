@@ -292,10 +292,11 @@ Project Deliverables:
 •Business insights and strategic recommendations.
 •Project documentation and dashboard screenshots.
 
-📷 9. Dashboard Preview :
+📷 9. Dashboard Preview.
 
-Executive Overview
-"Executive Overview" (Dashboard%20Screenshots/01.%20Executive_Overview.jpeg)
+Executive Overview :
+
+<img width="1336" height="756" alt="01  Executive_Overview" src="https://github.com/user-attachments/assets/394733c7-a969-4fce-970b-15672c292bbe" />
 
 Sales & Revenue Analysis
 
