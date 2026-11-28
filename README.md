@@ -369,6 +369,8 @@ Bushra Khan
 
 Bachelor of Computer Applications Student
 
+Business Intelligence | Data Analytics | Power BI
+
 This project is part of my learning journey in Data Analytics.
 
 ---
