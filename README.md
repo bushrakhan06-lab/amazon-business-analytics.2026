@@ -85,12 +85,19 @@ The 44 original dataset columns include Order ID, Order Date,	Month	,Quarter,	Ye
 🛠️ 5. Tools & Technologies Used :
 
 •Kaggle: Dataset sourcing.
+
 •Microsoft Excel: Initial data exploration and understanding.
+
 •Microsoft Power BI Desktop: Interactive dashboard development.
+
 •Power Query Editor: Data transformation and cleaning.
+
 •ETL: Extract, Transform and Load.
+
 •DAX (Data Analysis Expressions): Business calculations and analytical measures.
+
 •Power BI Data Modelling: Star schema architecture.
+
 •GitHub: Project documentation and portfolio hosting.
 
 🔄 6. Project Workflow & Methodology:
