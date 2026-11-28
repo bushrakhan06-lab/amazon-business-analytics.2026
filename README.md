@@ -56,7 +56,7 @@ Primary Tool| Microsoft Power BI
 Dataset Name: Amazon Sales Data 2026 
 
 Source: Kaggle 
-Dataset: https://drive.google.com/file/d/1eUMePUU33P_Bncw02QTGhlWs7VcHEhXC/view?usp=drivesdk
+Dataset: [Amazon Sales Data 2026.xlsm](https://github.com/user-attachments/files/35552408/Amazon.Sales.Data.2026.xlsm)
 
 Format: Excel
 
