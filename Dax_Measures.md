@@ -1,5 +1,3 @@
-"DAX Measures Documentation".
-
 Amazon India E-Commerce Business Analytics | Power BI
 
 1. Overview :
