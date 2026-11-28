@@ -295,8 +295,7 @@ Project Deliverables:
 📷 9. Dashboard Preview :
 
 Executive Overview
-
-![Executive Overview](Dashboard Screenshots/01. Executive_Overview.jpeg)
+"Executive Overview" (Dashboard%20Screenshots/01.%20Executive_Overview.jpeg)
 
 Sales & Revenue Analysis
 
