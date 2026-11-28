@@ -173,6 +173,8 @@ The following definitions should be verified against the implemented formulas:
 
 These definitions are important for maintaining consistency and accuracy across dashboard pages.
 
+Formating the DAX Measures formulas to ensures that the revenue, profit, percentage, decimal and count values are display correctly.
+
 14. Dashboard Applications :
 
 The 50 measures support the following six Power BI dashboard pages:
