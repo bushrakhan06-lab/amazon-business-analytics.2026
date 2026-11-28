@@ -381,6 +381,5 @@ This is an independent academic and portfolio project developed for educational 
 
 It is not an official Amazon project and is not affiliated with, endorsed by or commissioned by Amazon.
 
-The dataset is not verified internal Amazon business data. All findings are limited to the supplied sample dataset and should not be interpreted as actual Amazon corporate performance.
 
 Amazon is a trademark of Amazon.com, Inc. All rights belong to their respective owners.
