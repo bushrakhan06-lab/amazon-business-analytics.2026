@@ -105,9 +105,10 @@ The 44 original dataset columns include Order ID, Order Date,	Month	,Quarter,	Ye
 Phase 1 – Data Collection & Understanding.
 
 - Identified and downloaded the relevant e-commerce dataset from Kaggle.
-- Explored the original Excel workbook.
+- Explored the original Excel workbook. Understanding of the Data.
 - Studied the 44 dataset columns and their business meanings.
 - Identified the available data attributes and analytical requirements.
+- Understand the structured and unstructured data in the dataset.
 - Defined the major business questions.
 
 Phase 2 – Data Cleaning & ETL :
@@ -136,6 +137,11 @@ Dimension Tables:
 4. DimGeography – Regional and geographical analysis.
 5. DimChannel – Sales channel and device analysis.
 
+Organize and Clean the Model View, to make model look professional.
+
+Validate The Data Model.
+
+Data modelling relationship establish:
 Established five active one-to-many relationships between the fact and dimension tables, using single-direction filtering.
 
 Phase 4 – DAX Measures Development:
@@ -163,6 +169,10 @@ The calculations include:
 - Month-on-month performance.
 - Year-to-date calculations.
 - Dynamic text-based DAX measures to communicate business performance insights.
+
+Organise your DAX Measures professionally, for that I use Display Folders.
+
+Format the DAX measures to ensures that revenue/currency, profit, percentages, decimal, text and counts display correctly.
 
 Phase 5 – Interactive Dashboard Development :
 Developed six interconnected Power BI dashboard pages using a consistent design system, interactive slicers, KPI cards, charts, tables and analytical visuals
