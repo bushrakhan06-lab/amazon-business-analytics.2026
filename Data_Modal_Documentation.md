@@ -123,7 +123,8 @@ Day Number| Numeric weekday
 Week Number| Calendar week number
 Weekday/Weekend| Day classification
 
-Methodology:
+DAX Formula :
+
 DimDate =
 ADDCOLUMNS(
     CALENDAR(
@@ -170,7 +171,8 @@ Primary Key: Customer ID
 Column| Description
 Customer ID| Unique customer identifier
 
-Methodology:
+DAX Formula :
+
 DimCustomer =
 DISTINCT(
     SELECTCOLUMNS(
@@ -208,7 +210,8 @@ Brand| Product brand
 Category| Product category
 Sub-Category| Product sub-category
 
-Methodology:
+DAX Formula :
+
 ProductKey =
 UPPER(TRIM('Amazon Data'[Product Name]))
 & "|" &
@@ -255,7 +258,8 @@ State| State name
 City| City name
 Region| Geographical region
 
-Methodology  :
+DAX Formula :
+
 GeoKey =
 UPPER(TRIM('Amazon Data'[Country]))
 & "|" &
@@ -296,7 +300,8 @@ ChannelKey| Unique channel combination key
 Sales Channel| Sales channel
 Device Type| Purchasing device type
 
-Methodology:
+DAX Formula :
+
 ChannelKey =
 UPPER(TRIM('Amazon data'[Sales Channel]))
 & "|"& 
