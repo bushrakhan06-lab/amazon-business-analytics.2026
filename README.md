@@ -316,7 +316,7 @@ Project Deliverables:
 
 01. Executive Overview :
 
-<img width="1336" height="756" alt="01  Executive_Overview" src="https://github.com/user-attachments/assets/394733c7-a969-4fce-970b-15672c292bbe" />
+<img width="1237" height="672" alt="01  Executive_Overview" src="https://github.com/user-attachments/assets/3243b2d0-48d6-4a4c-8ff0-c3cc037a57a8" />
 
 02. Sales & Revenue Analysis :
 
