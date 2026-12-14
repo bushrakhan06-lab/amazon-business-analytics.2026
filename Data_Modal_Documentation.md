@@ -393,7 +393,7 @@ It supports the development of 50 DAX measures and six interactive dashboard pag
 
 ---
 
-Project: Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Project: Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth
 Case Study: Amazon India E-Commerce Business Analytics
 Tool: Microsoft Power BI
 Author: Bushra Khan
