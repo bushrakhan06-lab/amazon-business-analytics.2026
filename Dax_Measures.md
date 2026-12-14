@@ -1,6 +1,6 @@
 DAX Measures Documentation.
 
-Amazon India E-Commerce Business Analytics | Power BI
+Amazon India ECommerce Business Analytics | Power BI
 
 1. Overview :
 
@@ -190,6 +190,6 @@ The 50 measures support the following six Power BI dashboard pages:
 
 The 50 DAX measures form the analytical foundation of this Power BI project. They transform the prepared dataset into measurable business indicators and support interactive analysis across sales, profitability, operations, customers, inventory and strategic business performance.
 
-Project: Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Project: Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth
 Case Study: Amazon India E-Commerce Business Analytics
 Technology: Microsoft Power BI | DAX | Power Query | Star Schema
