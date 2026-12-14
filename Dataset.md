@@ -3,7 +3,7 @@ Dataset :
 
 Dataset Information :
 
-- Dataset Name: India Amazon Sales 2026 Data
+- Dataset Name: Amazon India Sales  Data 2026
 - Source: Kaggle
 - Data Type: Secondary data
 - File Format: Excel
