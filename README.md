@@ -1,7 +1,7 @@
 # amazon-business-analytics.2026
 🛒 Amazon India – Comprehensive E-Commerce Business Analytics Dashboard (2026)
 
-Topic : Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth.
+Topic : Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth.
 An End-to-End Business Intelligence & Data Analytics Project using Microsoft Power BI.
 
 
@@ -40,7 +40,7 @@ It is Designed to support data-driven decision-making and solve business challen
 
 📊 3. Project at a Glance :
 
-Project Title| Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Project Title| Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth
 Case Study| Amazon India E-Commerce Business
 Domain| Business Intelligence & Data Analytics
 Dataset Source| Kaggle
@@ -56,7 +56,7 @@ Primary Tool| Microsoft Power BI
 
 🗂️ 4. Dataset Information :
 
-Dataset Name: Amazon Sales Data 2026 
+Dataset Name: Amazon India Sales Data 2026 
 
 Source: Kaggle 
 Dataset: [Amazon Sales Data 2026.xlsm](https://github.com/user-attachments/files/35552408/Amazon.Sales.Data.2026.xlsm)
