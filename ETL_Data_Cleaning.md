@@ -11,7 +11,7 @@ Data preparation was carried out using Power Query Editor in Power BI Desktop.
 2. Dataset Overview :
 
 Attribute| Details
-Dataset Name| India Amazon Sales 2026 Data
+Dataset Name| Amazon India Sales Data 2026 
 Data Source| Kaggle
 Data Type| Secondary Data
 File Format| Excel
@@ -196,6 +196,6 @@ By importing, transforming, cleaning, profiling and validating the source data, 
 
 ---
 
-Project: Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Project: Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth
 Case Study: Amazon India E-Commerce Business Analytics
 Tool: Microsoft Power BI – Power Query Editor
