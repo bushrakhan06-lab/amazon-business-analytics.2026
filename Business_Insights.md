@@ -1,6 +1,6 @@
 Business Insights & Strategic Recommendations.
 
-Amazon India E-Commerce Business Analytics
+Amazon India ECommerce Business Analytics
 
 1. Introduction
 
@@ -262,7 +262,7 @@ The overall objective is to support smarter business decisions through meaningfu
 
 ---
 
-Project: Multi-Dimensional Business Analytics for Smarter Decisions and Strategic Growth
+Project: Amazon India Ecommerce Business Analytics for Smarter Decisions and Strategic Growth
 Case Study: Amazon India E-Commerce Business Analytics
 Tools: Microsoft Power BI, Power Query, DAX and Microsoft Excel
 Author: Bushra Khan
