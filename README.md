@@ -370,6 +370,22 @@ Business & Analytical Skills:
 - Strategic Recommendations
 - Data-Driven Decision-Making
 
+📥 10. Download the Power BI Dashboard
+
+The interactive Power BI dashboard developed for this project is available below.
+
+Dashboard File: 
+
+Version: v1.0
+
+The dashboard contains two analytical pages:
+Executive Overview – Overall business performance and KPIs.
+Sales Performance Analysis – Revenue, orders and sales trends.
+Product Performance Analysis – Product categories and top-performing products.
+Customer Insights – Customer behaviour and purchasing patterns.
+Profitability Analysis – Profit margins, revenue and financial performance.
+Inventory Analysis – Stock levels and inventory performance.
+
 🚀 11. Future Scope:
 
 Potential future enhancements include:
