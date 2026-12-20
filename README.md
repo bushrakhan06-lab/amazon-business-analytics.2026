@@ -374,7 +374,7 @@ Business & Analytical Skills:
 
 The interactive Power BI dashboard developed for this project is available below.
 
-Dashboard File: 
+Dashboard File: https://github.com/bushrakhan06-lab/amazon-business-analytics.2026/releases/tag/v1.0
 
 Version: v1.0
 
